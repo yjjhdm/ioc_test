@@ -1,0 +1,60 @@
+# =========================
+# IDEA 相关
+# =========================
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+# =========================
+# Maven / Gradle 构建目录
+# =========================
+target/
+build/
+.gradle/
+gradle-app.setting
+!gradle-wrapper.jar
+
+# =========================
+# 编译输出
+# =========================
+*.class
+*.jar
+*.war
+*.ear
+*.zip
+*.tar.gz
+*.rar
+
+# =========================
+# 日志、临时文件
+# =========================
+*.log
+logs/
+temp/
+tmp/
+*.tmp
+*.bak
+*.swp
+.DS_Store
+Thumbs.db
+
+# =========================
+# 配置文件、密钥、环境变量
+# =========================
+application-local.yml
+application-local.properties
+*.local
+.env
+.env.*
+!.env.example
+
+# =========================
+# 测试、数据
+# =========================
+*.h2.db
+*.mv.db
+data/
+db/
+
